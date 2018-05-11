@@ -2,6 +2,8 @@ Welcome to the me-trying-a-github-wiki wiki!
 
 Trying an incipient link: [[Sandbox]].
 
+Back to the project [Code](..)
+
 How about a link with a slash in it?
 
 double bracket: [[docs/Hello, World]]
