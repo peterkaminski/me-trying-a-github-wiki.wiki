@@ -4,4 +4,6 @@ Trying an incipient link: [[Sandbox]].
 
 How about a link with a slash in it?
 
-[[docs/Hello, World]]
+double bracket: [[docs/Hello, World]]
+
+url-style: [docs/Hello, World](docs/Hello, World)
