@@ -1,1 +1,2 @@
-Ye Olde Footer
+[[Home]]
+• [Back to Code](../../wiki)
