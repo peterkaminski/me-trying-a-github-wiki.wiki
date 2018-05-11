@@ -9,3 +9,5 @@ double bracket: [[docs/Hello, World]]
 url-style: [docs/Hello, World](docs/Hello, World)
 
 no hierarchy: [hello](hello)
+
+[hello/world](hello/world)
