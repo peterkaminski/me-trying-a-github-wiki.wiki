@@ -7,3 +7,5 @@ How about a link with a slash in it?
 double bracket: [[docs/Hello, World]]
 
 url-style: [docs/Hello, World](docs/Hello, World)
+
+no hierarchy: [hello](hello)
