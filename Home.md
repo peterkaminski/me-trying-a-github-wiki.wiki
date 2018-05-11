@@ -10,4 +10,9 @@ url-style: [docs/Hello, World](docs/Hello, World)
 
 no hierarchy: [hello](hello)
 
-[hello/world](hello/world)
+hierarchy doesn't work: [hello/world](hello/world)
+
+By the way, if you're reading this, also check out these engines which work in the backend like GitHub wikis:
+
+* [gollum/gollum: A simple, Git\-powered wiki with a sweet API and local frontend\.](https://github.com/gollum/gollum)
+* [claudioc/jingo: Node\.js based Wiki](https://github.com/claudioc/jingo)
