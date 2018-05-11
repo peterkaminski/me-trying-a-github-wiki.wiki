@@ -1,2 +1,1 @@
-[[Home]]
-• [Back to Code](../..)
+Ye Olde Footer
