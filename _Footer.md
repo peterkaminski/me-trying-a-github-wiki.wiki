@@ -1,2 +1,2 @@
 [[Home]]
-• [Back to Code](../../wiki)
+• [Back to Code](../..)
